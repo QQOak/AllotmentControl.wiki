@@ -66,7 +66,7 @@ This is for horticultural use only.  Security is out of scope.
   * indoor
 
 ## moisture
-
+* software calibration / sensitivty
 
 # Controls
 
